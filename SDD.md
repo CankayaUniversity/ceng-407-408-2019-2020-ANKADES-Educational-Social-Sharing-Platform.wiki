@@ -1,1 +1,1 @@
-[SDD](* https://1drv.ms/w/s!ApnX8pxRMkNggQE4PrCOhUlhLMLb)
+[SDD](https://1drv.ms/w/s!ApnX8pxRMkNggQE4PrCOhUlhLMLb)
