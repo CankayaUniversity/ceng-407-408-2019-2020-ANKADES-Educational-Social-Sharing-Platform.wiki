@@ -1,7 +1,7 @@
 * [Project Literature](https://docs.google.com/document/d/1r6wkSVml4VXSZf8s1pt1__z_xnU3E6DmCyA5HMG2rHk/edit?usp=sharing)
 
-<p><span style="font-weight: 400;">A Review of the Computer Science Literature Relating to Educational Social Sharing Platform</span></p>
-<p><span style="font-weight: 400;">&nbsp;</span></p>
+# <p><span style="font-weight: 400;">A Review of the Computer Science Literature Relating to Educational Social Sharing Platform</span></p>
+
 <p><span style="font-weight: 400;">&nbsp;</span></p>
 <p><strong>Abstract</strong><span style="font-weight: 400;">&nbsp;</span></p>
 <p><span style="font-weight: 400;">&nbsp;</span></p>
