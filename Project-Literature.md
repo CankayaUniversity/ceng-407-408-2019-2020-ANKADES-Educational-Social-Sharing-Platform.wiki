@@ -51,16 +51,13 @@
 
 <p><span style="font-weight: 400;">&ldquo;Newer technologies such as computers and video conferencing are not necessarily better (or worse) for teaching or learning than older technologies . . . they are just different . . . The choice of technology should be driven by the needs of the learners and the context in which we are working, not by its novelty.&rdquo;Bates AW. Technology, open learning and distance education. London: Routledge, 1995&nbsp;</span></p>
 
-<p><strong>II.Problem Statement</strong></p>
-<p>&nbsp;</p>
+<p><strong>II.Problem Statement</strong>
 <p><span style="font-weight: 400;">In the field of software, it was observed that the information encountered during various researches was mostly in foreign languages.</span> <span style="font-weight: 400;">In these studies, the accuracy of the information obtained is not always clear.</span> <span style="font-weight: 400;">It takes time to understand the research topic in a foreign language.</span> <span style="font-weight: 400;">Time is also spent to distinguish the accuracy of the information encountered.</span> <span style="font-weight: 400;">It was aimed to close this lack of resources in the native language and to make a system that confirms the accuracy of the information.</span></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+
 <p><strong>III.ANKADES Educational Social Sharing Platform</strong><span style="font-weight: 400;">&nbsp;</span></p>
 <p>&nbsp;</p>
-<p><span style="font-weight: 400;">Ankades is an educational platform. Users&nbsp; will be able to create a blog platform on the category of education as a social media tool. Users will be able to share articles, photos or videos by category due to lack of material or information. This platform will be divided into blog and forum. In the blog section, users will be able to share their articles and various resources. In the Forum section, members can ask each other questions and answer questions. Approved answers will also appear in the forum. Each user will be able to edit their own panel. Super users will be able to make any changes to the site. In this platform, in addition to the competencies, there will be credit for asking and answering questions. Each member will be credited a credit point to the user account after registration. These credits will allow users to post topics in the forum. Members of the forum will be allowed to ask questions as much as their credits.</span></p>
-<p><span style="font-weight: 400;">&nbsp;</span></p>
+<p><span style="font-weight: 400;">Ankades is an educational platform. Users&nbsp; will be able to create a blog platform on the category of education as a social media tool. Users will be able to share articles, photos or videos by category due to lack of material or information. This platform will be divided into blog and forum. In the blog section, users will be able to share their articles and various resources. In the Forum section, members can ask each other questions and answer questions. Approved answers will also appear in the forum. Each user will be able to edit their own panel. Super users will be able to make any changes to the site. In this platform, in addition to the competencies, there will be credit for asking and answering questions. Each member will be credited a credit point to the user account after registration. These credits will allow users to post topics in the forum. Members of the forum will be allowed to ask questions as <p><span style="font-weight: 400;">&nbsp;</span></p>
+much as their credits.</span></p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p><span style="font-weight: 400;">&nbsp;</span></p>
@@ -69,8 +66,6 @@
 <p><span style="font-weight: 400;">&nbsp;</span></p>
 <p><span style="font-weight: 400;">There are lots of MLE and VLE platforms such as Chegg, Codecademy, Stackoverflow, Wikipedia, Khan Academy. &nbsp; Chegg contains licensed books, and questions for the evaluation of books. The access is provided after a fee is paid. However, not all questions are answered here. This leads to limited access. Codecademy provides information on programming only.People can question about software in Stackoverflow.</span> <span style="font-weight: 400;">Users can be asked questions in many areas of the site. Stackoverflow answers can be verified by users. Another platform is Wikipedia. The information shared here is popular. Known general truths are shared, there is no accuracy criterion. It is a sharing site for general culture. There will be verified information on the site. At Khan Academy, only mathematical articles and videos are available. The user will have access to various articles for each category opened on the site. As a result of our research, e-learning resources in the field of software are not available in our native language at all. In this study, it is aimed to create a web based platform that people can use in this field .On the other sites reviewed, it was observed that resources were limited in various ways (such as payment of fees).In this platform, there will be a credit system in which users may earn own credits by their own effort.&nbsp;</span></p>
 <p>&nbsp;</p>
-<p><span style="font-weight: 400;">&nbsp;</span></p>
-<p><span style="font-weight: 400;">&nbsp;</span></p>
 <p><span style="font-weight: 400;">&nbsp;</span></p>
 <p><strong>&nbsp;</strong></p>
 <p><strong>&nbsp;References</strong></p>
