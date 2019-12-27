@@ -154,7 +154,7 @@
 <p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 2">Class&nbsp;</span><span data-ccp-parastyle="heading 2">Diagram</span><span data-ccp-parastyle="heading 2">&nbsp;
 </span></span></strong></p>
 
-[!ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-ANKADES-Educational-Social-Sharing-Platform/issues/2#issue-542984682)
+![ClassDiagram](https://user-images.githubusercontent.com/56322958/71532015-6aff2180-2902-11ea-9afa-234b917b20eb.jpg)
 
 <p><em><span data-contrast="none"><span data-ccp-charstyle="Heading 2 Char">&nbsp;</span></span></em><em><span data-contrast="none"><span data-ccp-charstyle="Heading 2 Char">Figure</span></span></em><em><span data-contrast="none"><span data-ccp-charstyle="Heading 2 Char">&nbsp;1 Class&nbsp;</span></span></em><em><span data-contrast="none"><span data-ccp-charstyle="Heading 2 Char">Diagram</span></span></em><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
 <p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559738&quot;:40,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
