@@ -1,158 +1,295 @@
-[SDD](https://1drv.ms/w/s!ApnX8pxRMkNggQE4PrCOhUlhLMLb)
-
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 1">Introduction</span></span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559738&quot;:240,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></strong></p>
-<p><span data-contrast="auto">Web-</span><span data-contrast="auto">based</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;is a&nbsp;</span><span data-contrast="auto">way</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">using</span><span data-contrast="auto">&nbsp;web-</span><span data-contrast="auto">based</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">technologies</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">or</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">tools</span><span data-contrast="auto">&nbsp;in a&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">process</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">In</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">other</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">words</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">learner</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">uses</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">mainly</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">computers</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">interact</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">with</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">teacher</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">other</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">students</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">material</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">It</span><span data-contrast="auto">&nbsp;is a platform&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">makes</span><span data-contrast="auto">&nbsp;it&nbsp;</span><span data-contrast="auto">easier</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">for</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">users</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">access</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">through</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">interactive</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">.&nbsp;</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559731&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 1">Scope</span></span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559738&quot;:240,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></strong></p>
-<p><span data-contrast="auto">Ankades</span><span data-contrast="auto">&nbsp;is an&nbsp;</span><span data-contrast="auto">educational</span><span data-contrast="auto">&nbsp;platform.&nbsp;</span><span data-contrast="auto">Users</span><span data-contrast="auto">&nbsp;&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">able</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">create</span><span data-contrast="auto">&nbsp;a&nbsp;</span><span data-contrast="auto">blog</span><span data-contrast="auto">&nbsp;platform on&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">category</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">education</span><span data-contrast="auto">&nbsp;as a&nbsp;</span><span data-contrast="auto">social</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">media</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">tool</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">Users</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">able</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">share</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">articles</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">photos</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">or</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">videos</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">by</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">category</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">due</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">lack</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">material</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">or</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">There</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">lecture</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">notes</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">questions</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">solutions</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">for</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">various</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">departments</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">Teacher</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">articles</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">published</span><span data-contrast="auto">&nbsp;in a&nbsp;</span><span data-contrast="auto">foreign</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">language</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">translated</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">into</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">Turkish</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">Topics</span><span data-contrast="auto">&nbsp;in&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">categories</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be in&nbsp;</span><span data-contrast="auto">Turkish</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">Topics</span><span data-contrast="auto">&nbsp;in&nbsp;</span><span data-contrast="auto">foreign</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">languages</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">translated</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">into</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">Turkish</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">published</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">This</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">section</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">add</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">questions</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">solutions</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">questions</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">answers</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">users</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">who</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">want</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">share</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">this</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">type</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">shared</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">within</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;site&nbsp;</span><span data-contrast="auto">rules</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559731&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="none"><span data-ccp-parastyle="heading 1">Glossarry</span></span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559738&quot;:240,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<table data-tablestyle="MsoNormalTable" data-tablelook="1536">
-<tbody>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="none">Term</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><strong><span data-contrast="none">Definition</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:2,&quot;335551620&quot;:2,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">E-</span></strong><strong><span data-contrast="auto">conferencing</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">It</span><span data-contrast="auto">&nbsp;is a&nbsp;</span><span data-contrast="auto">system</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;is&nbsp;</span><span data-contrast="auto">used</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;talk online.&nbsp;</span><span data-contrast="auto">nowadays</span><span data-contrast="auto">&nbsp;it is&nbsp;</span><span data-contrast="auto">used</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">prevent</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">need</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">for</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">travel</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">E-</span></strong><strong><span data-contrast="auto">learning</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">It</span><span data-contrast="auto">&nbsp;is a&nbsp;</span><span data-contrast="auto">way</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">through</span><span data-contrast="auto">&nbsp;internet&nbsp;</span><span data-contrast="auto">tools</span><span data-contrast="auto">&nbsp;(video&nbsp;</span><span data-contrast="auto">watching</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">accessing</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">resources</span><span data-contrast="auto">).</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">HTML</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="auto">(</span><span data-contrast="auto">hypertext</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">markup</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">language</span><span data-contrast="auto">)</span><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">&nbsp;A&nbsp;</span><span data-contrast="auto">widely</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">used</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">language</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">for</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">creating</span><span data-contrast="auto">&nbsp;web&nbsp;</span><span data-contrast="auto">pages</span><span data-contrast="auto">. HTML&nbsp;</span><span data-contrast="auto">files</span><span data-contrast="auto">&nbsp;can&nbsp;</span><span data-contrast="auto">also</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">contain</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">links</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">other</span><span data-contrast="auto">&nbsp;file&nbsp;</span><span data-contrast="auto">types</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">including</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">word-processed</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">files</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">spreadsheets</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">presentation</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">slides</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">other</span><span data-contrast="auto">&nbsp;web&nbsp;</span><span data-contrast="auto">pages</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Hyperlinks</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">Clicking</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">within</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;site is&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">provide</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">transition</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;a&nbsp;</span><span data-contrast="auto">different</span><span data-contrast="auto">&nbsp;web&nbsp;</span><span data-contrast="auto">page</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Internet</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">A global&nbsp;</span><span data-contrast="auto">computer</span><span data-contrast="auto">&nbsp;network. (</span><span data-contrast="auto">for</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">example</span><span data-contrast="auto">, web&nbsp;</span><span data-contrast="auto">or</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">email</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">systems</span><span data-contrast="auto">).&nbsp;</span><span data-contrast="auto">Computers</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">connect</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;Internet,&nbsp;</span><span data-contrast="auto">other</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">computers</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">through</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">host</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">computers</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">are</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">connected</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">via</span><span data-contrast="auto">&nbsp;modem&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;network&nbsp;</span><span data-contrast="auto">connections</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Internet service&nbsp;</span></strong><strong><span data-contrast="auto">provider</span></strong><strong><span data-contrast="auto">&nbsp;(ISP)</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">Home&nbsp;</span><span data-contrast="auto">users</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">often</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">access</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;internet&nbsp;</span><span data-contrast="auto">through</span><span data-contrast="auto">&nbsp;an internet service&nbsp;</span><span data-contrast="auto">provider</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">hosts</span><span data-contrast="auto">&nbsp;a PC network&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;is&nbsp;</span><span data-contrast="auto">constantly</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">connected</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;internet.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Ethernet</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">It</span><span data-contrast="auto">&nbsp;is&nbsp;</span><span data-contrast="auto">usually</span><span data-contrast="auto">&nbsp;a&nbsp;</span><span data-contrast="auto">computer</span><span data-contrast="auto">&nbsp;network&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">shares</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">within</span><span data-contrast="auto">&nbsp;an&nbsp;</span><span data-contrast="auto">organization</span><span data-contrast="auto">. Access&nbsp;</span><span data-contrast="auto">normally</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">requires</span><span data-contrast="auto">&nbsp;a&nbsp;</span><span data-contrast="auto">password</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;is&nbsp;</span><span data-contrast="auto">limited</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;a&nbsp;</span><span data-contrast="auto">specific</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">user</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">range</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Managed</span></strong><strong><span data-contrast="auto">&nbsp;</span></strong><strong><span data-contrast="auto">learning</span></strong><strong><span data-contrast="auto">&nbsp;</span></strong><strong><span data-contrast="auto">environment</span></strong><strong><span data-contrast="auto">&nbsp;(MLE)</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">Usually</span><span data-contrast="auto">&nbsp;has an&nbsp;</span><span data-contrast="auto">integrated</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">function</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">providing</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">administrative</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">tools</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">such</span><span data-contrast="auto">&nbsp;as&nbsp;</span><span data-contrast="auto">student</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">records</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">linking</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">with</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">other</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">management</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">systems</span><span data-contrast="auto">&nbsp;.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Search</span></strong><strong><span data-contrast="auto">&nbsp;</span></strong><strong><span data-contrast="auto">engines</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">Can be&nbsp;</span><span data-contrast="auto">used</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">help</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">find</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">Video&nbsp;&nbsp;</span></strong><strong><span data-contrast="auto">streaming</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">The</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">process</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">by</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">which</span><span data-contrast="auto">&nbsp;video&nbsp;</span><span data-contrast="auto">images</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">are</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">able</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">stored</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">downloaded</span><span data-contrast="auto">&nbsp;on&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;web.&nbsp;</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="auto">Virtual&nbsp;</span></strong><strong><span data-contrast="auto">learning</span></strong><strong><span data-contrast="auto">&nbsp;</span></strong><strong><span data-contrast="auto">environment</span></strong><strong><span data-contrast="auto">&nbsp;(VLE)</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="auto">A&nbsp;</span><span data-contrast="auto">set of</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">electronic</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">teaching</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">tools</span><span data-contrast="auto">.&nbsp;</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="auto">Principal</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">components</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">include</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">systems</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;can&nbsp;</span><span data-contrast="auto">map</span><span data-contrast="auto">&nbsp;a&nbsp;</span><span data-contrast="auto">curriculum</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">track</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">student</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">activity</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">provide</span><span data-contrast="auto">&nbsp;online&nbsp;</span><span data-contrast="auto">student</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">support</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">electronic</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">communication</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-<tr>
-<td data-celllook="0">
-<p><strong><span data-contrast="auto">World&nbsp;</span></strong><strong><span data-contrast="auto">wide</span></strong><strong><span data-contrast="auto">&nbsp;web (web)</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="auto">Block</span></strong><strong><span data-contrast="auto">&nbsp;</span></strong><strong><span data-contrast="auto">Diagram</span></strong><strong><span data-contrast="auto">&nbsp;</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="auto">UML Diagram</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="auto">Database</span></strong><strong><span data-contrast="auto">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559685&quot;:708,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-<td data-celllook="0">
-<p><span data-contrast="auto">Use</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;internet&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">present</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">various</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">types</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">Websites</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">or</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">home</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">pages</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">may</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">accessed</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">with</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">aid</span><span data-contrast="auto">&nbsp;of a browser&nbsp;program .</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="auto">The type of schema which components in the system are displayed in blocks</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="auto">Unified Modelling Language</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-contrast="auto">A structured set of data that is organized to be easily accessed and managed.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:257}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-</td>
-</tr>
-</tbody>
+<h1>
+    Introduction
+</h1>
+<p>
+    Web-based learning is a way of learning using web-based technologies or
+    tools in a learning process. In other words, learner uses mainly computers
+    to interact with the teacher, other students and learning material. It is a
+    platform that makes it easier for users to access information through
+    interactive learning.
+</p>
+<h1>
+    Scope
+</h1>
+<p>
+    Ankades is an educational platform. Users will be able to create a blog
+    platform on the category of education as a social media tool. Users will be
+    able to share articles, photos or videos by category due to lack of
+    material or information. There will be lecture notes, questions and
+    solutions for various departments. Teacher articles will be published in a
+    foreign language and will be translated into Turkish. Topics in the
+    categories will be in Turkish. Topics in foreign languages will be
+    translated into Turkish and published. This section will add questions
+    solutions, questions and answers, users who want to share this type will be
+    shared within the site rules.
+</p>
+<h1>
+    Glossarry
+</h1>
+<table border="0" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td width="301" valign="top">
+                <p align="center">
+                    <strong>Term</strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p align="center">
+                    <strong>Definition</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>E-conferencing </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    It is a system that is used to talk online. nowadays it is
+                    used to prevent the need for travel.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>E-learning</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    It is a way of learning through internet tools (video
+                    watching, accessing resources).
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>HTML</strong>
+                    <strong> </strong>
+                </p>
+                <p>
+                    (hypertext markup language)
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    A widely used language for creating web pages. HTML files
+                    can also contain links to other file types, including
+                    word-processed files, spreadsheets, presentation slides,
+                    and other web pages.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Hyperlinks</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    Clicking within the site is to provide the transition to a
+                    different web page.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Internet</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    A global computer network. (for example, web or email
+                    systems). Computers connect to the Internet, other
+                    computers through the host computers that are connected via
+                    modem and network connections.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Internet service provider (ISP)</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    Home users often access the internet through an internet
+                    service provider that hosts a PC network that is constantly
+                    connected to the internet.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Ethernet</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    It is usually a computer network that shares information
+                    within an organization. Access normally requires a password
+                    and is limited to a specific user range.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Managed learning environment (MLE)</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    Usually has an integrated function, providing
+                    administrative tools, such as student records, and linking
+                    with other management information systems .
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Search engines</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    Can be used to help to find information.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>Video streaming</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    The process by which video images are able to be stored and
+                    downloaded on the web.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong></strong>
+                </p>
+                <p>
+                    <strong>Virtual learning environment (VLE)</strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    A set of electronic teaching and learning tools.
+                </p>
+                <p>
+                    Principal components include systems that can map a
+                    curriculum, track student activity, and provide online
+                    student support and electronic communication.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top">
+                <p>
+                    <strong>World wide web (web)</strong>
+                    <strong> </strong>
+                </p>
+                <p>
+                    <strong></strong>
+                </p>
+                <p>
+                    <strong></strong>
+                </p>
+                <p>
+                    <strong>Block Diagram</strong>
+                    <strong> </strong>
+                </p>
+                <p>
+                    <strong></strong>
+                </p>
+                <p>
+                    <strong>UML Diagram</strong>
+                </p>
+                <p>
+                    <strong></strong>
+                </p>
+                <p>
+                    <strong>Database</strong>
+                    <strong> </strong>
+                </p>
+            </td>
+            <td width="301" valign="top">
+                <p>
+                    Use of the internet to present various types of
+                    information. Websites or home pages may be accessed with
+                    the aid of a browser program .
+                </p>
+                <p>
+                    The type of schema which components in the system are
+                    displayed in blocks
+                </p>
+                <p>
+                    Unified Modelling Language
+                </p>
+                <p>
+                    A structured set of data that is organized to be easily
+                    accessed and managed.
+                </p>
+            </td>
+        </tr>
+    </tbody>
 </table>
-<p><span data-contrast="auto">&nbsp;</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 2">Overview</span></span><span data-contrast="none"><span data-ccp-parastyle="heading 2">&nbsp;</span></span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559738&quot;:40,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></strong></p>
-<p><span data-contrast="auto">In</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">second</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">part</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">document</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">we</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">explain</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">purpose</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">target</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">audience</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">project</span><span data-contrast="auto">,&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">methodology</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">project</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">development</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">requirements</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">actors</span><span data-contrast="auto">. At&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">same</span><span data-contrast="auto">&nbsp;time,&nbsp;</span><span data-contrast="auto">users</span><span data-contrast="auto">'&nbsp;</span><span data-contrast="auto">privileges</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">are</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">described</span><span data-contrast="auto">&nbsp;in&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">use</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">case</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">section</span><span data-contrast="auto">.&nbsp;</span><span data-contrast="auto">Requirements</span><span data-contrast="auto">&nbsp;&nbsp;</span><span data-contrast="auto">section</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">describes</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">functional</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">non-functional</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">requirements</span><span data-contrast="auto">&nbsp;of&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">project</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 2">Problem&nbsp;</span></span><span data-contrast="none"><span data-ccp-parastyle="heading 2">Description</span></span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></strong></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 2">Perspective</span></span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559738&quot;:40,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></strong></p>
-<p><span data-contrast="auto">This</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">project</span><span data-contrast="auto">&nbsp;has&nbsp;</span><span data-contrast="auto">been</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">determined</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">according</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;web&nbsp;</span><span data-contrast="auto">based</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">learning</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">that</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">article</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">research</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">actively</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">used</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">access</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">to</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">correct</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">information</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">also</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">the</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">logic</span><span data-contrast="auto">&nbsp;of a&nbsp;</span><span data-contrast="auto">social</span><span data-contrast="auto">&nbsp;platform.&nbsp;</span><span data-contrast="auto">This</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">app</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">will</span><span data-contrast="auto">&nbsp;be&nbsp;</span><span data-contrast="auto">developed</span><span data-contrast="auto">&nbsp;in&nbsp;</span><span data-contrast="auto">accordance</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">with</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">higher</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">education</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">and</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">those</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">doing</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">research</span><span data-contrast="auto">&nbsp;at&nbsp;</span><span data-contrast="auto">various</span><span data-contrast="auto">&nbsp;</span><span data-contrast="auto">level</span><span data-contrast="auto">.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559739&quot;:160,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 1">ANKADES&nbsp;</span></span><span data-contrast="none"><span data-ccp-parastyle="heading 1">Web&nbsp;</span></span><span data-contrast="none"><span data-ccp-parastyle="heading 1">Page</span></span><span data-contrast="none"><span data-ccp-parastyle="heading 1">&nbsp;Architecture Design</span></span></strong><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:0,&quot;335559740&quot;:259}">&nbsp;</span></p>
-<p><strong><span data-contrast="none"><span data-ccp-parastyle="heading 2">Class&nbsp;</span><span data-ccp-parastyle="heading 2">Diagram</span><span data-ccp-parastyle="heading 2">&nbsp;
-</span></span></strong></p>
+<h2>
+    Overview
+</h2>
+<p>
+    In the second part of the document, we explain the purpose and target
+    audience of the project, the methodology of the project development and the
+    requirements of the actors. At the same time, users' privileges are
+    described in the use case section. Requirements section describes the
+    functional and non-functional requirements of the project.
+</p>
+<h2>
+    Problem Description
+</h2>
+<h2>
+    Perspective
+</h2>
+<p>
+    This project has been determined according to web based learning that
+    article research will be actively used and access to the correct
+    information and also the logic of a social platform. This app will be
+    developed in accordance with higher education and those doing research at
+    various level.
+</p>
+<h1>
+</h1>
+<h1>
+    ANKADES Web Page Architecture Design
+</h1>
+<h2>
+    Class Diagram
+</h2>
 
 ![ClassDiagram](https://user-images.githubusercontent.com/56322958/71532015-6aff2180-2902-11ea-9afa-234b917b20eb.jpg)
 
