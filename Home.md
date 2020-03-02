@@ -11,4 +11,4 @@
 * [SDD](https://1drv.ms/w/s!ApnX8pxRMkNgf-r7SyhwwrORrr0)
 * [Project Report Version 1 ](https://1drv.ms/w/s!ApnX8pxRMkNggQ_1Ti7qeip_IQkZ)
 
-* [CENG 408 WORK PLAN]https://1drv.ms/x/s!ApnX8pxRMkNggRigkVez6AMYnAJR?e=hTnpgO
+*  [CENG 408 WORK PLAN](https://1drv.ms/x/s!ApnX8pxRMkNggRigkVez6AMYnAJR?e=hTnpgO)
