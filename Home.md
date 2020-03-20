@@ -13,4 +13,4 @@
 
 *  [CENG 408 WORK PLAN](https://1drv.ms/x/s!ApnX8pxRMkNggRigkVez6AMYnAJR?e=hTnpgO)
 
-*  [CENG TEST PLAN] (https://1drv.ms/w/s!ApnX8pxRMkNggRqWtqcXTZfNKfF1?e=YoECJc)
+*  [CENG TEST PLAN](https://1drv.ms/w/s!ApnX8pxRMkNggRqWtqcXTZfNKfF1?e=YoECJc)
