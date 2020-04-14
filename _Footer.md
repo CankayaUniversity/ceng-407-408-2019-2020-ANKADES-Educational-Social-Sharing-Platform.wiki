@@ -1,1 +1,1 @@
-[Ankades Web Site](http://ankades.xyz/)
+[Ankades Web Site](http://ankacademy.net)
