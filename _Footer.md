@@ -1,1 +1,1 @@
-[Ankades - Ankacademy Web Site](http://ankacademy.net)
+[Ankades - Ankacademy Web Site](http://ankacademy.com)
