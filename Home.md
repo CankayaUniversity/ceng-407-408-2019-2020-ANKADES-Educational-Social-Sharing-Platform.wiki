@@ -15,4 +15,6 @@
 
 *  [CENG 408 TEST PLAN](https://1drv.ms/w/s!ApnX8pxRMkNggRqWtqcXTZfNKfF1?e=YoECJc)
 
+*  [CENG 408 TEST PLAN VERSION 2](https://1drv.ms/w/s!ApnX8pxRMkNggSDzP6JYFJnFxJbS?e=tABvCf)
+
 *  [CENG 408 REPORT Version 1](https://1drv.ms/b/s!ApnX8pxRMkNggR4cwlCd5m-YsI-H)
