@@ -1,0 +1,1 @@
+[ANKADES TEST PLAN VERSİON 2](https://1drv.ms/w/s!ApnX8pxRMkNggSDzP6JYFJnFxJbS?e=tABvCf)
