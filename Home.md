@@ -18,3 +18,5 @@
 *  [CENG 408 TEST PLAN VERSION 2](https://1drv.ms/w/s!ApnX8pxRMkNggSDzP6JYFJnFxJbS?e=tABvCf)
 
 *  [CENG 408 REPORT Version 1](https://1drv.ms/b/s!ApnX8pxRMkNggR4cwlCd5m-YsI-H)
+
+*  [CENG 408 Project Demo Video](https://www.youtube.com/watch?v=QIvkF5vm4x8)
