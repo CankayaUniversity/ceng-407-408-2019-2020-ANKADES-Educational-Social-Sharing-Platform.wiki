@@ -20,3 +20,5 @@
 *  [CENG 408 REPORT Version 1](https://1drv.ms/b/s!ApnX8pxRMkNggR4cwlCd5m-YsI-H)
 
 *  [CENG 408 Project Demo Video](https://www.youtube.com/watch?v=QIvkF5vm4x8)
+
+*  [CENG 408 FİNAL PRESENTATION](https://drive.google.com/file/d/1F8X3REWWwKESd0ft4DUbcVtgsd8las1w/view?usp=sharing)
